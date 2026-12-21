@@ -62,6 +62,7 @@ Best validation accuracy	48.02%
 Final validation loss	1.64487
 Weighted F1-score	0.38
 The same validation set was used during training and final evaluation. We do not report these results as an independent test of the augmented model.
+
 Technologies Used
 - Python
 - TensorFlow and Keras
@@ -71,6 +72,7 @@ Technologies Used
 - Scikit-learn
 - Matplotlib and Seaborn
 - Jupyter Notebook / Google Colab
+
 Project Structure
 female-Blood-group-detection-using-fingerprint/
 ├── static/
@@ -81,17 +83,25 @@ female-Blood-group-detection-using-fingerprint/
 ├── .python-version
 ├── .gitignore
 └── README.md
+
 Our training notebook is girls_original_data (1).ipynb. Trained model files are generated separately from the code and should be kept locally when excluded by our Git ignore rules.
+
 Running the Project
+
 Clone the repository:
 git clone https://github.com/Payal928/female-Blood-group-detection-using-fingerprint.git
 cd female-Blood-group-detection-using-fingerprint
+
 Create a virtual environment (Windows PowerShell):
 python -m venv venv
+
 .\venv\Scripts\Activate.ps1
+
 pip install -r requirements.txt
+
 To train the model, open the training notebook in Jupyter or Google Colab, configure the dataset path and run the training cells. To run the web application, make sure the compatible trained model is available at the path expected by app.py.
-Limitations
+
+**Limitations
 Our dataset is limited, and the model needs further evaluation on an independent dataset with participant-level separation. We keep collected fingerprint images private and do not publish identifiable biometric samples or health labels.
 
 The model's predictions are experimental and must not be used for medical decisions. Blood groups should be determined using validated blood-sample testing (MedlinePlus).
