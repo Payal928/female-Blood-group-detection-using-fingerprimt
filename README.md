@@ -73,16 +73,6 @@ Technologies Used
 - Matplotlib and Seaborn
 - Jupyter Notebook / Google Colab
 
-Project Structure
-female-Blood-group-detection-using-fingerprint/
-├── static/
-├── templates/
-├── app.py
-├── requirements.txt
-├── runtime.txt
-├── .python-version
-├── .gitignore
-└── README.md
 
 Our training notebook is girls_original_data (1).ipynb. Trained model files are generated separately from the code and should be kept locally when excluded by our Git ignore rules.
 
